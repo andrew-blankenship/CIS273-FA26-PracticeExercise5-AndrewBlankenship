@@ -6,7 +6,7 @@ The unit tests in the `UnitTests` project are the specification. You are done wh
 
 ## Getting started
 
-You need the .NET 9 SDK.
+You need the .NET 10 SDK.
 
 ```bash
 dotnet build                                            # compile everything

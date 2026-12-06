@@ -1,0 +1,503 @@
+{
+  "packageGovernance": {
+    "totalDistinctPackages": 14,
+    "totalVersionDriftInstances": 0,
+    "targetFramework": "net10.0",
+    "packages": [
+      {
+        "name": "coverlet.collector",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.1.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.1.0",
+            "projects": [
+              "UnitTests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.ApplicationInsights",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.23.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.23.0",
+            "projects": [
+              "UnitTests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.CodeCoverage",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "18.11.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "18.11.0",
+            "projects": [
+              "UnitTests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.NET.Test.Sdk",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "18.11.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "18.11.0",
+            "projects": [
+              "UnitTests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Testing.Extensions.Telemetry",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.5.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.5.2",
+            "projects": [
+              "UnitTests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Testing.Extensions.TrxReport.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.5.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.5.2",
+            "projects": [
+              "UnitTests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Testing.Platform",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.5.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.5.2",
+            "projects": [
+              "UnitTests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Testing.Platform.MSBuild",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.5.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.5.2",
+            "projects": [
+              "UnitTests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.TestPlatform.ObjectModel",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "18.11.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "18.11.0",
+            "projects": [
+              "UnitTests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.TestPlatform.TestHost",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "18.11.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "18.11.0",
+            "projects": [
+              "UnitTests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "MSTest.Analyzers",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.2",
+            "projects": [
+              "UnitTests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "MSTest.TestAdapter",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.2",
+        "isCompatible": false,
+        "description": "NuGet package is deprecated",
+        "versions": [
+          {
+            "version": "4.5.2",
+            "projects": [
+              "UnitTests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "MSTest.TestFramework",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.2",
+        "isCompatible": false,
+        "description": "NuGet package is deprecated",
+        "versions": [
+          {
+            "version": "4.5.2",
+            "projects": [
+              "UnitTests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Diagnostics.DiagnosticSource",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "5.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "5.0.0",
+            "projects": [
+              "UnitTests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "name": "PracticeExercise5",
+      "path": "PracticeExercise5/PracticeExercise5.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net9.0"
+      ],
+      "targetFramework": "net10.0",
+      "dependencies": {
+        "packages": [],
+        "assemblies": [],
+        "projectReferences": [],
+        "frameworkReferences": []
+      }
+    },
+    {
+      "name": "UnitTests",
+      "path": "UnitTests/UnitTests.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net9.0"
+      ],
+      "targetFramework": "net10.0",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "coverlet.collector",
+            "version": "10.1.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "UnitTests/UnitTests.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Microsoft.ApplicationInsights",
+            "version": "2.23.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MSTest.TestAdapter \u003E Microsoft.Testing.Extensions.Telemetry \u003E Microsoft.ApplicationInsights"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeCoverage",
+            "version": "18.11.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Test.Sdk \u003E Microsoft.CodeCoverage"
+            ]
+          },
+          {
+            "name": "Microsoft.NET.Test.Sdk",
+            "version": "18.11.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "UnitTests/UnitTests.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Microsoft.Testing.Extensions.Telemetry",
+            "version": "2.5.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MSTest.TestAdapter \u003E Microsoft.Testing.Extensions.Telemetry"
+            ]
+          },
+          {
+            "name": "Microsoft.Testing.Extensions.TrxReport.Abstractions",
+            "version": "2.5.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MSTest.TestAdapter \u003E Microsoft.Testing.Extensions.TrxReport.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Testing.Platform",
+            "version": "2.5.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MSTest.TestAdapter \u003E Microsoft.Testing.Extensions.Telemetry \u003E Microsoft.Testing.Platform"
+            ]
+          },
+          {
+            "name": "Microsoft.Testing.Platform.MSBuild",
+            "version": "2.5.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MSTest.TestAdapter \u003E Microsoft.Testing.Platform.MSBuild"
+            ]
+          },
+          {
+            "name": "Microsoft.TestPlatform.ObjectModel",
+            "version": "18.11.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MSTest.TestAdapter \u003E Microsoft.TestPlatform.ObjectModel"
+            ]
+          },
+          {
+            "name": "Microsoft.TestPlatform.TestHost",
+            "version": "18.11.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Test.Sdk \u003E Microsoft.TestPlatform.TestHost"
+            ]
+          },
+          {
+            "name": "MSTest.Analyzers",
+            "version": "4.5.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MSTest.TestFramework \u003E MSTest.Analyzers"
+            ]
+          },
+          {
+            "name": "MSTest.TestAdapter",
+            "version": "4.5.2",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "UnitTests/UnitTests.csproj"
+              }
+            ],
+            "description": "NuGet package is deprecated",
+            "compatibility": "newVersionNeeded",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "MSTest.TestFramework",
+            "version": "4.5.2",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "UnitTests/UnitTests.csproj"
+              }
+            ],
+            "description": "NuGet package is deprecated",
+            "compatibility": "newVersionNeeded",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "System.Diagnostics.DiagnosticSource",
+            "version": "5.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MSTest.TestAdapter \u003E Microsoft.Testing.Extensions.Telemetry \u003E Microsoft.ApplicationInsights \u003E System.Diagnostics.DiagnosticSource"
+            ]
+          }
+        ],
+        "assemblies": [
+          {
+            "name": "$(_TestFrameworkExtensionsRoot)MSTest.TestFramework.Extensions",
+            "version": "",
+            "isTransitive": true,
+            "physicalPath": "UnitTests/$(_TestFrameworkExtensionsRoot)MSTest.TestFramework.Extensions.dll",
+            "compatibility": "valid"
+          },
+          {
+            "name": "$(_TestAdapterPlatformServicesRoot)MSTest.TestAdapter",
+            "version": "",
+            "isTransitive": true,
+            "physicalPath": "UnitTests/$(_TestAdapterPlatformServicesRoot)MSTest.TestAdapter.dll",
+            "compatibility": "valid"
+          },
+          {
+            "name": "$(_TestAdapterPlatformServicesRoot)MSTestAdapter.PlatformServices",
+            "version": "",
+            "isTransitive": true,
+            "physicalPath": "UnitTests/$(_TestAdapterPlatformServicesRoot)MSTestAdapter.PlatformServices.dll",
+            "compatibility": "valid"
+          }
+        ],
+        "projectReferences": [
+          {
+            "name": "PracticeExercise5",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "UnitTests/UnitTests.csproj"
+              }
+            ],
+            "compatibility": "valid"
+          }
+        ],
+        "frameworkReferences": []
+      }
+    }
+  ]
+}

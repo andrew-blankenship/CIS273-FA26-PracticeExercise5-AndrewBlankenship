@@ -1,5 +1,4 @@
 ﻿using PracticeExercise5;
-
 namespace UnitTests;
 
 [TestClass]

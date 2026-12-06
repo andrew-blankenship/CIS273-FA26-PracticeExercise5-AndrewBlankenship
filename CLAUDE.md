@@ -8,7 +8,7 @@ CIS273 (Data Structures) practice exercise: implement a generic binary search tr
 
 ## Commands
 
-Both projects target .NET 9 (`net9.0`). Tests use MSTest 4.x: use `Assert.ThrowsExactly<T>` (`Assert.ThrowsException` no longer exists in MSTest 4).
+Both projects target .NET 10 (`net10.0`). Tests use MSTest 4.x: use `Assert.ThrowsExactly<T>` (`Assert.ThrowsException` no longer exists in MSTest 4).
 
 ```bash
 dotnet build                                              # build solution
@@ -23,7 +23,7 @@ dotnet run --project PracticeExercise5                    # console stub (Hello 
 - `PracticeExercise5/IBinarySearchTree.cs`: the interface contract. Its members are grouped into basic operations, "Advanced" members (Min/Max, Median, NextKey/PrevKey, RangeSearch), and traversals. **The public API is key/value-only.** No public member takes or returns a node, the same design as `SortedDictionary`/`TreeMap`. Keep it that way.
 - `PracticeExercise5/BinarySearchTree.cs`: the implementation. Keys are always `int`, and `T` is the value type. Most operations use a public or property entry point that checks `IsEmpty` and then calls a private `XxxRecursive(node, ...)` helper. Follow this pattern for new members.
 - `PracticeExercise5/BinarySearchTreeNode.cs`: an `internal` class, so the test project can't see it. The node has `Key`, `Value`, `Left`, `Right` **and `Parent`**. `GetNode`, `MinNode` and `MaxNode` are `private` helpers in the tree class.
-- `IsEmpty` has `[MemberNotNullWhen(false, nameof(Root))]`, so code after an `if (IsEmpty) return …;` guard can use `Root` without nullable warnings. Both projects currently build with 0 warnings.
+- `IsEmpty` has `[MemberNotNullWhen(false, nameof(Root))]`, so code after an `if (IsEmpty) return …;` guard can use `Root` without nullable warnings. Keep nullable warnings enabled.
 
 ## Behavior the tests expect (not obvious from the interface)
 
